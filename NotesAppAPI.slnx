@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="NotesApp.API/NotesApp.API.csproj" />
+  <Project Path="NotesApp.Business/NotesApp.Business.csproj" />
+  <Project Path="NotesApp.Core/NotesApp.Core.csproj" />
+  <Project Path="NotesApp.Data/NotesApp.Data.csproj" />
+</Solution>
